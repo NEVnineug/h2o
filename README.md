@@ -49,4 +49,7 @@ python3 -I tools/optimize_images.py <raw-media-dir> .
   `lead_submit`, `lead_form_open`, `phone_click`.
 - PDF-плани квартир ведуть на h2o.best.
 - URL нові (`/kvartyry/`, `/tsiny/` …); редиректи зі старих `/ua/...` потрібно налаштувати на сервері.
-- Для GitHub Pages у підпапці: `BASE=/h2o/ node build/build.mjs` (впливає лише на 404.html), публікація з `/docs`.
+- GitHub Pages: https://nevnineug.github.io/h2o/docs/ (Pages публікує корінь гілки).
+  Збірка для Pages: `PAGES_BASE=/h2o/docs/ node build/build.mjs` — додає в корінь репозиторію
+  `index.html` (перенаправлення на `docs/`), `404.html` і `.nojekyll`.
+  Якщо в налаштуваннях Pages обрати джерело `/docs`, збирайте з `BASE=/h2o/`.

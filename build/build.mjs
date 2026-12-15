@@ -73,7 +73,17 @@ write('kontakty/', 1, () => contactsPage(ctx), { priority: 0.8 });
 // 404: served from any depth on static hosts → absolute base (override with BASE=/h2o/ for GitHub Pages)
 const BASE = process.env.BASE || '/';
 lib.setDepth(0);
-fs.writeFileSync(path.join(OUT, '404.html'), lib.page({ title: 'Сторінку не знайдено — ЖК H2O', description: 'Сторінку не знайдено.', body: notFound(), noindex: true, base: BASE }));
+const page404 = (base) => lib.page({ title: 'Сторінку не знайдено — ЖК H2O', description: 'Сторінку не знайдено.', body: notFound(), noindex: true, base });
+fs.writeFileSync(path.join(OUT, '404.html'), page404(BASE));
+
+// GitHub Pages served from the repository root (site lives in /docs):
+// PAGES_BASE=/h2o/docs/ adds a root 404 and a root redirect to docs/.
+if (process.env.PAGES_BASE) {
+  const ROOT = path.resolve(OUT, '..');
+  fs.writeFileSync(path.join(ROOT, '404.html'), page404(process.env.PAGES_BASE));
+  fs.writeFileSync(path.join(ROOT, 'index.html'), `<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><title>ЖК H2O</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=docs/"><link rel="canonical" href="docs/"><script>location.replace('docs/' + location.search + location.hash)</script></head><body><a href="docs/">ЖК H2O — перейти на сайт</a></body></html>\n`);
+  fs.writeFileSync(path.join(ROOT, '.nojekyll'), '');
+}
 
 /* assets */
 function copyDir(src, dst) {
