@@ -1,0 +1,41 @@
+<svg width="56" height="58" viewBox="0 0 56 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_152_1355" fill="white">
+<rect y="42" width="29" height="16" rx="1"/>
+</mask>
+<rect y="42" width="29" height="16" rx="1" stroke="#2BABE2" stroke-width="4.6" mask="url(#path-1-inside-1_152_1355)"/>
+<mask id="path-2-inside-2_152_1355" fill="white">
+<rect x="27" y="42" width="29" height="16" rx="1"/>
+</mask>
+<rect x="27" y="42" width="29" height="16" rx="1" stroke="#2BABE2" stroke-width="4.6" mask="url(#path-2-inside-2_152_1355)"/>
+<mask id="path-3-inside-3_152_1355" fill="white">
+<rect y="28" width="29" height="16" rx="1"/>
+</mask>
+<rect y="28" width="29" height="16" rx="1" stroke="#2BABE2" stroke-width="4.6" mask="url(#path-3-inside-3_152_1355)"/>
+<mask id="path-4-inside-4_152_1355" fill="white">
+<rect width="29" height="16" rx="1"/>
+</mask>
+<rect width="29" height="16" rx="1" stroke="#2BABE2" stroke-width="4.6" mask="url(#path-4-inside-4_152_1355)"/>
+<mask id="path-5-inside-5_152_1355" fill="white">
+<rect x="27" y="14" width="29" height="16" rx="1"/>
+</mask>
+<rect x="27" y="14" width="29" height="16" rx="1" stroke="#2BABE2" stroke-width="4.6" mask="url(#path-5-inside-5_152_1355)"/>
+<mask id="path-6-inside-6_152_1355" fill="white">
+<rect x="27" y="28" width="17" height="16" rx="1"/>
+</mask>
+<rect x="27" y="28" width="17" height="16" rx="1" stroke="#2BABE2" stroke-width="4.6" mask="url(#path-6-inside-6_152_1355)"/>
+<rect x="4" y="19" width="2" height="6" fill="#2BABE2"/>
+<rect x="4" y="7" width="2" height="2" fill="#2BABE2"/>
+<rect x="4" y="35" width="2" height="2" fill="#2BABE2"/>
+<rect x="4" y="49" width="2" height="2" fill="#2BABE2"/>
+<rect x="31" y="49" width="2" height="2" fill="#2BABE2"/>
+<rect x="31" y="21" width="2" height="2" fill="#2BABE2"/>
+<rect x="23" y="7" width="2" height="2" fill="#2BABE2"/>
+<rect x="23" y="35" width="2" height="2" fill="#2BABE2"/>
+<rect x="38" y="35" width="2" height="2" fill="#2BABE2"/>
+<rect x="23" y="49" width="2" height="2" fill="#2BABE2"/>
+<rect x="50" y="49" width="2" height="2" fill="#2BABE2"/>
+<rect x="50" y="21" width="2" height="2" fill="#2BABE2"/>
+<rect x="9" y="19" width="2" height="6" fill="#2BABE2"/>
+<rect x="14" y="19" width="2" height="6" fill="#2BABE2"/>
+<rect x="19" y="19" width="2" height="6" fill="#2BABE2"/>
+</svg>
